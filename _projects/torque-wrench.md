@@ -3,7 +3,7 @@ layout: project
 title: Torque Wrench Design
 description: Designing a 600 in-lbf indicating torque wrench with hand calculations, materials selection and FEM
 technologies: [Python, Ansys Mechanical, Autodesk Fusion, Ansys Granta EduPack]
-image: /assets/images/torque-wrench-thumb.svg
+image: /assets/images/torque-wrench-photo.svg
 ---
 
 For the final design project in MAE 3270, I designed a non-ratcheting, 3/8 in drive, horizontally indicating torque wrench rated for **600 in-lbf**. The handle works as a cantilever spring. Its bending deflection at the grip, read against an indicator bar, measures the applied torque. So the goal was to make the handle as **flexible** as possible while making sure it never fails by yielding, crack growth or fatigue.
