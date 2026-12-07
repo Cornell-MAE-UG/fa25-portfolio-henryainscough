@@ -3,6 +3,7 @@ layout: project
 title: "No Hands On Deck: Autonomous Sailboat Steering"
 description: "MAE 3260 group project on autopilot and windvane steering for the Vaimos sailboat robot"
 technologies: [MATLAB]
+image: /assets/images/istockphoto-830496096-612x612.jpg
 ---
 
 ## Full Report
