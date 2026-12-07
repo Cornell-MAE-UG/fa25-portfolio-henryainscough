@@ -5,6 +5,10 @@ description: "MAE 3260 group project on autopilot and windvane steering for the 
 technologies: [MATLAB]
 ---
 
+## Full Report
+
+[Open or download the full report (PDF)]({{ "/assets/MAE%203260%20Final%20Group%20Work_%20Exploring%20a%20System%20of%20Interest.pdf" | relative_url }})
+
 ## Overview
 
 For our MAE 3260 (System Dynamics) final project, my group (Kayla Palumbo, Sofia Savoia, Katherine Krishtopa and I) looked at how a robotic sailboat can hold and change its own heading. Autonomous sailboats can collect ocean data for months on wind power alone, but with nobody at the helm the heading wanders: weather helm turns the bow toward the wind, waves push it around, and nothing brings it back.
@@ -30,7 +34,3 @@ I then added the real actuator: a ±25° rudder limit and a servo modeled as a 0
 - **More gain is not a faster turn.** Raising the gain from 1.2 to 20 got the turn started sooner but added overshoot and rudder work without settling any faster (10.8 s versus 9.2 s).
 - **Constant disturbances need integral action.** Weather helm is equivalent to a 5.4° rudder offset. Proportional control leaves the boat about 4.5° off course, while PI control removes the error in about 25 s. A 3° wave disturbance at about 1 rad/s produced only about 0.9° of heading oscillation with either controller.
 - **Passive steering can keep up with active steering.** The windvane's dynamics are much faster than the boat's, so it steered a 30° turn almost exactly like the proportional autopilot with no power at all, though it shares the same weather-helm offset and follows the wind rather than a compass heading.
-
-## Full Report
-
-[Open or download the full report (PDF)]({{ "/assets/MAE%203260%20Final%20Group%20Work_%20Exploring%20a%20System%20of%20Interest.pdf" | relative_url }})
