@@ -28,8 +28,6 @@ For the Fluid Mechanical Dissection project in How Fluid Machines Work, my team,
 - **Editing:** I edited the final submitted dissection video.
 - **Narration and filming:** Narration was split evenly across the team, and I narrated my share. All of us filmed.
 
-The other parts of the teardown and the analysis itself were team work, and I don't claim them as my own.
-
 ## The Analysis
 
 Air drawn through the carburetor speeds up as the passage narrows from the 0.550 in inlet to the 0.312 in throat. By continuity, the throat velocity is (0.550 / 0.312)² ≈ 3.11 times the inlet velocity. Bernoulli's equation then gives the pressure drop at the throat. With an inlet velocity of 15 m/s and air density of 1.2 kg/m³, the drop is about 1.17 kPa. That pressure difference pulls fuel through a 0.075 in jet. Treating the jet as an orifice (Q = C<sub>d</sub>A√(2Δp/ρ<sub>f</sub>), with C<sub>d</sub> = 0.7 and gasoline at 740 kg/m³) gives about 214 mL/min of fuel.
