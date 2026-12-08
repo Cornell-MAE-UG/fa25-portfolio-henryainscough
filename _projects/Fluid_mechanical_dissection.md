@@ -28,13 +28,7 @@ For the Fluid Mechanical Dissection project in How Fluid Machines Work, my team,
 - **Editing:** I edited the final submitted dissection video.
 - **Narration and filming:** Narration was split evenly across the team, and I narrated my share. All of us filmed.
 
-## The Analysis
-
-Air drawn through the carburetor speeds up as the passage narrows from the 0.550 in inlet to the 0.312 in throat. By continuity, the throat velocity is (0.550 / 0.312)² ≈ 3.11 times the inlet velocity. Bernoulli's equation then gives the pressure drop at the throat. With an inlet velocity of 15 m/s and air density of 1.2 kg/m³, the drop is about 1.17 kPa. That pressure difference pulls fuel through a 0.075 in jet. Treating the jet as an orifice (Q = C<sub>d</sub>A√(2Δp/ρ<sub>f</sub>), with C<sub>d</sub> = 0.7 and gasoline at 740 kg/m³) gives about 214 mL/min of fuel.
-
-Widening the throat by 25%, to 0.390 in, cuts the velocity ratio to about 1.99 and the pressure drop to about 0.40 kPa. Fuel flow falls to about 125 mL/min, roughly 42% less, so the engine would run much leaner. The model assumes steady, incompressible, one-dimensional, inviscid flow up to the throat (valid here since the Mach number stays below 0.3) and a constant discharge coefficient.
-
 ## What I Learned
 
-- **Why a trimmer uses a diaphragm carburetor.** A float-bowl carburetor relies on gravity to hold the fuel level, so it only works upright. A string trimmer is swung around at every angle, so it uses a flexible diaphragm instead. Low pressure in the metering chamber pulls the diaphragm in against atmospheric pressure, which presses the metering lever and opens the inlet needle valve to let fuel in. It made sense once I saw it, but taking the carburetor apart and seeing the diaphragm and lever in place made the mechanism concrete.
+- **Why a trimmer uses a diaphragm carburetor.** A float-bowl carburetor relies on gravity to hold the fuel level, so it only works upright. A string trimmer is swung around at every angle, so it uses a flexible diaphragm instead. Upon inspection this makes sense, so I wasn't surprised when I learned this, but it was interesting to learn all the same.
 - **Small geometry changes have large effects.** A 25% change in throat diameter changes fuel delivery by about 42%, because the pressure drop depends on the square of the velocity ratio.
