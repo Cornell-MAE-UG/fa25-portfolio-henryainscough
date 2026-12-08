@@ -19,7 +19,7 @@ technologies: [Fluid Mechanics, Mechanical Teardown, Video Scripting and Editing
 
 ## Overview
 
-For the Fluid Mechanical Dissection project in How Fluid Machines Work, my team, Team Spear, took apart a Troy-Bilt TB75SS gas string trimmer and explained how air and fuel move through it. The trimmer runs on a 31 cc two-stroke engine fed by a diaphragm carburetor. We disassembled the whole machine, from the drive shaft and bump-feed head to the air intake, carburetor, cylinder and crankcase, then built a simplified model of the carburetor to answer a design question: what happens to the fuel supply if the venturi throat is made 25% wider?
+For the Fluid Mechanical Dissection project in How Fluid Machines Work, my team, Team Spear, took apart a Troy-Bilt TB75SS gas string trimmer and explained how air and fuel move through it. The trimmer runs on a 31 cc two-stroke engine fed by a diaphragm carburetor. We disassembled the whole machine, analysed the carburetor, and answered the question "What happens to the fuel supply if the venturi throat is made 25% wider?"
 
 ## My Contributions
 
