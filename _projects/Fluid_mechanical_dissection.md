@@ -3,6 +3,7 @@ layout: project
 title: Fluid Mechanical Dissection
 description: "Team Spear's teardown of a Troy-Bilt TB75SS string trimmer and a fluid-mechanics analysis of its diaphragm carburetor"
 technologies: [Fluid Mechanics, Mechanical Teardown, Video Scripting and Editing]
+image: /assets/images/IMG_0032.JPG
 ---
 
 ## Dissection Video
