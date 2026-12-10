@@ -8,9 +8,14 @@ image: /assets/images/torque-wrench-photo.svg
 
 ## Full Report
 
-[Open or download the full report (PDF)]({{ "/assets/torque-wrench-report.pdf" | relative_url }})
-
-<iframe src="{{ '/assets/torque-wrench-report.pdf' | relative_url }}" width="100%" height="800" style="border: 1px solid #ccc;" title="Torque wrench design report"></iframe>
+<div id="report-viewer"><p><em>The full report is being finalised and will be posted here soon.</em></p></div>
+<script>
+fetch("{{ '/assets/torque-wrench-report.pdf' | relative_url }}", { method: "HEAD" }).then(function (r) {
+  if (r.ok) {
+    document.getElementById("report-viewer").innerHTML = '<p><a href="{{ '/assets/torque-wrench-report.pdf' | relative_url }}">Open or download the full report (PDF)</a></p><iframe src="{{ '/assets/torque-wrench-report.pdf' | relative_url }}" width="100%" height="800" style="border: 1px solid #ccc;" title="Torque wrench design report"></iframe>';
+  }
+});
+</script>
 
 ## Overview
 
