@@ -97,3 +97,8 @@ Because the system will be outdoors, the cage must also be protected from the we
 ## Fabrication, Assembly Analysis and Design Sketches
 
 Please find all on the provided pdf
+
+<div class="slf-nav" style="margin-top:2.5rem; display:flex; gap:1.5rem; flex-wrap:wrap;">
+  <a href="{{ "/projects/SFL_Project/" | relative_url }}" class="back-arrow"><i class="bi bi-arrow-left-circle-fill"></i> Back to Open Design Project</a>
+  <a href="{{ "/" | relative_url }}" class="back-arrow"><i class="bi bi-house-door-fill"></i> Home</a>
+</div>
