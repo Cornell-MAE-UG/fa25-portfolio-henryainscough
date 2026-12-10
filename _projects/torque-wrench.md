@@ -3,8 +3,8 @@ layout: project
 title: "Torque Wrench Design"
 description: "MAE 3270 design project: redesigning a 600 in-lbf indicating torque wrench for sensitivity, strength and fatigue life"
 technologies: [Ansys Mechanical, Fusion 360, Granta EduPack]
-image: /assets/images/Screenshot%202026-12-09%20at%2017.34.59.png
-imagealt: "Ansys total deformation of our Ti-6Al-4V torque wrench handle at 600 in-lbf"
+image: /assets/images/wrench.png
+imagealt: "Torque wrench icon"
 ---
 
 ## Full Report
