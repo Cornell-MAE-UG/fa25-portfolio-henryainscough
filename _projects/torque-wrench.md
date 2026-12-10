@@ -9,14 +9,9 @@ imagealt: "Torque wrench icon"
 
 ## Full Report
 
-<div id="report-viewer"><p><em>The full report is being finalised and will be posted here soon.</em></p></div>
-<script>
-fetch("{{ '/assets/torque-wrench-report.pdf' | relative_url }}", { method: "HEAD" }).then(function (r) {
-  if (r.ok) {
-    document.getElementById("report-viewer").innerHTML = '<p><a href="{{ '/assets/torque-wrench-report.pdf' | relative_url }}">Open or download the full report (PDF)</a></p><iframe src="{{ '/assets/torque-wrench-report.pdf' | relative_url }}" width="100%" height="800" style="border: 1px solid #ccc;" title="Torque wrench design report"></iframe>';
-  }
-});
-</script>
+[Open or download the full report (PDF)]({{ "/assets/MAE%203270%20Design%20Project.pdf" | relative_url }})
+
+<iframe src="{{ '/assets/MAE%203270%20Design%20Project.pdf' | relative_url }}" width="100%" height="800" style="border: 1px solid #ccc;" title="Torque wrench design report"></iframe>
 
 ## Overview
 
@@ -36,9 +31,9 @@ Combining the beam equations gives the key design relationship for the deflectio
 |---|---|---|---|
 | Load-point deflection (hand / FEM) | 0.421 in / 0.467 in | 1.13 in / 1.14 in | at least 1.0 in |
 | Nominal bending stress | 35.6 ksi | 41.0 ksi | - |
-| Static safety factor, X<sub>o</sub> | - | 2.78 | at least 2 |
+| Static safety factor, X<sub>o</sub> | 10.4 | 2.78 | at least 2 |
 | Crack growth safety factor, X<sub>K</sub> | 1.06 | 4.69 | at least 2 |
-| Fatigue safety factor, X<sub>S</sub> | - | 1.54 | at least 1.5 |
+| Fatigue safety factor, X<sub>S</sub> | 4.22 | 1.54 | at least 1.5 |
 | Handle weight | 1.04 lb | 0.60 lb | - |
 | Material cost | $6.26 | $6.96 | - |
 
