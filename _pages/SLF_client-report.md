@@ -140,3 +140,8 @@ Throughout the design process, we sought guidance from **Professor V. Hunter Ada
 | Battery Holder | AA battery holder with wire leads | In house | Wires soldered to motor | Holds batteries and supplies power | $0.00 |
 | AC Adaptor | 12 VDC, 1500 mA | In house | NA | Powers the electric field | $0.00 |
 | **Total Cost** | | | | | **$76.35** |
+
+<div class="slf-nav" style="margin-top:2.5rem; display:flex; gap:1.5rem; flex-wrap:wrap;">
+  <a href="{{ "/projects/SFL_Project/" | relative_url }}" class="back-arrow"><i class="bi bi-arrow-left-circle-fill"></i> Back to Open Design Project</a>
+  <a href="{{ "/" | relative_url }}" class="back-arrow"><i class="bi bi-house-door-fill"></i> Home</a>
+</div>
