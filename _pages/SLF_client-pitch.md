@@ -79,3 +79,8 @@ We will de-risk using field testing and asking experts about electrical regulati
 
 3. **What spacing constraints exist between vineyard rows and its perimeter?**
    Affects the size and placement of the zappers and the bat boxes.
+
+<div class="slf-nav" style="margin-top:2.5rem; display:flex; gap:1.5rem; flex-wrap:wrap;">
+  <a href="{{ "/projects/SFL_Project/" | relative_url }}" class="back-arrow"><i class="bi bi-arrow-left-circle-fill"></i> Back to Open Design Project</a>
+  <a href="{{ "/" | relative_url }}" class="back-arrow"><i class="bi bi-house-door-fill"></i> Home</a>
+</div>
